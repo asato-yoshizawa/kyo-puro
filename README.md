@@ -111,3 +111,4 @@ console.error('Debug:', variable);
 - [AtCoder](https://atcoder.jp/)
 - [Bun Documentation](https://bun.sh)
 - [TypeScript Documentation](https://www.typescriptlang.org/)
+# kyo-puro
